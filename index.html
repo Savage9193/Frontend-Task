@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="icon" href="assets/images/headerlogo.webp" type="image/x-icon">
+  <meta name="description" content="22nd Premier Schools Exhibition — India's finest boarding, international and day schools on one platform.">
+  <link rel="icon" href="assets/images/headerlogo.webp" type="image/webp">
   <title>Premier Schools Exhibition | 22nd Edition</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,93 +14,94 @@
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
 
-  <header class="header">
-    <div class="header__inner">
+  <header class="header" id="header">
+    <div class="header__bar">
       <a class="header__logo" href="#" aria-label="Premier Schools Exhibition home">
-        <img src="assets/images/headerlogo.webp" width="200" height="54" alt="Premier Schools Exhibition">
+        <img src="assets/images/headerlogo.webp" width="280" height="120" alt="Premier Schools Exhibition">
       </a>
-      <nav class="header__nav" aria-label="Primary">
-        <ul class="header__list">
-          <li><a class="header__link" href="#schools">Schools</a></li>
-          <li><a class="header__link" href="#choose">Choose</a></li>
-          <li><a class="header__link" href="#exhibition">Exhibition</a></li>
-          <li><a class="header__link header__link--cta" href="#register">Register</a></li>
-        </ul>
-      </nav>
       <button class="header__toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
         <span class="header__toggle-bar"></span>
         <span class="header__toggle-bar"></span>
         <span class="header__toggle-bar"></span>
       </button>
+      <nav class="header__nav" aria-label="Primary">
+        <ul class="header__list">
+          <li><a class="header__link header__link--active" href="#">About Us</a></li>
+          <li><a class="header__link" href="#events">Events Schedule</a></li>
+          <li><a class="header__link" href="#schools">Participating Schools</a></li>
+          <li><a class="header__link" href="#gallery">Gallery</a></li>
+          <li><a class="header__link" href="#choose">For Visitors</a></li>
+          <li><a class="header__link header__link--cta" href="#register">Register Now</a></li>
+        </ul>
+      </nav>
     </div>
     <nav class="header__mobile" id="mobile-nav" aria-label="Mobile" hidden>
       <ul class="header__mobile-list">
-        <li><a class="header__mobile-link" href="#schools">Schools</a></li>
-        <li><a class="header__mobile-link" href="#choose">Choose</a></li>
-        <li><a class="header__mobile-link" href="#exhibition">Exhibition</a></li>
-        <li><a class="header__mobile-link" href="#register">Register</a></li>
+        <li><a class="header__mobile-link" href="#">About Us</a></li>
+        <li><a class="header__mobile-link" href="#events">Events Schedule</a></li>
+        <li><a class="header__mobile-link" href="#schools">Participating Schools</a></li>
+        <li><a class="header__mobile-link" href="#gallery">Gallery</a></li>
+        <li><a class="header__mobile-link" href="#choose">For Visitors</a></li>
+        <li><a class="header__mobile-link header__mobile-link--cta" href="#register">Register Now</a></li>
       </ul>
     </nav>
   </header>
 
   <main id="main">
-    <section class="hero" aria-labelledby="hero-heading">
-      <div class="hero__slider" role="region" aria-roledescription="carousel" aria-label="Featured highlights" tabindex="0">
+    <!-- Hero: dual-axis slider -->
+    <section class="hero" aria-label="Featured banners">
+      <div class="hero__slider" role="region" aria-roledescription="carousel" aria-label="Hero banners" tabindex="0" aria-live="polite">
         <div class="hero__track" data-hero-track>
           <article class="hero__slide hero__slide--active" role="group" aria-roledescription="slide" aria-label="1 of 4">
             <picture class="hero__media" data-parallax>
-              <source media="(max-width: 768px)" srcset="assets/images/mb_banner.webp">
-              <img src="assets/images/banner.webp" width="1920" height="800" alt="">
+              <source media="(max-width: 767px)" srcset="assets/images/mb_banner.webp">
+              <img src="assets/images/banner.webp" width="1920" height="800" alt="22nd Premier Schools Exhibition banner">
             </picture>
-            <div class="hero__shade" aria-hidden="true"></div>
-            <div class="hero__content" data-parallax>
-              <span class="hero__badge">22nd Edition</span>
-              <h1 class="hero__title" id="hero-heading">Premier Schools Exhibition</h1>
-              <p class="hero__text">India&rsquo;s finest Boarding, International &amp; Day Schools on one platform.</p>
-              <a class="hero__btn" href="#register">Register Now</a>
+            <div class="hero__overlay" aria-label="Featured exhibition highlights">
+              <p class="hero__eyebrow">22nd Edition</p>
+              <h1 class="hero__heading">Premier Schools Exhibition</h1>
+              <p class="hero__text">Discover India's most trusted platform for boarding, international and day-school admissions.</p>
+              <div class="hero__overlay-actions">
+                <a class="hero__primary-link" href="#events">View Schedule</a>
+                <a class="hero__secondary-link" href="#schools">Explore Schools</a>
+              </div>
             </div>
           </article>
           <article class="hero__slide" role="group" aria-roledescription="slide" aria-label="2 of 4" aria-hidden="true">
-            <img class="hero__media" src="assets/images/top.webp" width="1200" height="900" alt="" data-parallax>
-            <div class="hero__shade" aria-hidden="true"></div>
-            <div class="hero__content" data-parallax>
-              <span class="hero__badge">Boarding Schools</span>
-              <h2 class="hero__title">Choose the Right Fit for Your Child</h2>
-              <p class="hero__text">Explore legacy boarding schools across 20+ cities — from hill stations to metros.</p>
-              <a class="hero__btn" href="#choose">Explore Schools</a>
+            <img class="hero__media" src="assets/images/why.webp" width="1920" height="800" alt="Why choose a boarding school" data-parallax>
+            <div class="hero__overlay" aria-label="Why parents choose us">
+              <p class="hero__eyebrow">Guided School Discovery</p>
+              <h1 class="hero__heading">Choose the Right School</h1>
+              <p class="hero__text">Compare schools, meet principals and explore admissions guidance in one place.</p>
+              <div class="hero__overlay-actions">
+                <a class="hero__primary-link" href="#choose">See How It Works</a>
+              </div>
             </div>
           </article>
           <article class="hero__slide" role="group" aria-roledescription="slide" aria-label="3 of 4" aria-hidden="true">
-            <img class="hero__media" src="assets/images/top.webp" width="1400" height="600" alt="" data-parallax>
-            <div class="hero__shade" aria-hidden="true"></div>
-            <div class="hero__content" data-parallax>
-              <span class="hero__badge">Scholarships</span>
-              <h2 class="hero__title">Merit-Based Scholarships &amp; Freeships</h2>
-              <p class="hero__text">On-spot scholarships and financial aid counselling at the exhibition.</p>
-              <a class="hero__btn" href="#exhibition">View Gallery</a>
+            <img class="hero__media" src="assets/images/top.webp" width="1400" height="900" alt="Premier Schools Exhibition overview" data-parallax>
+            <div class="hero__overlay" aria-label="Exhibition overview">
+              <p class="hero__eyebrow">Trusted by Families</p>
+              <h1 class="hero__heading">A Legacy of School Guidance</h1>
+              <p class="hero__text">For over two decades, the exhibition has brought leading schools together for parents and students.</p>
+              <div class="hero__overlay-actions">
+                <a class="hero__primary-link" href="#schools">Meet Participating Schools</a>
+              </div>
             </div>
           </article>
           <article class="hero__slide" role="group" aria-roledescription="slide" aria-label="4 of 4" aria-hidden="true">
-            <img class="hero__media" src="assets/images/join.webp" width="1400" height="500" alt="" data-parallax>
-            <div class="hero__shade" aria-hidden="true"></div>
-            <div class="hero__content" data-parallax>
-              <span class="hero__badge">17 Cities Worldwide</span>
-              <h2 class="hero__title">Meet Us Across India &amp; Abroad</h2>
-              <p class="hero__text">10 Indian cities and international locations across UAE, Thailand, Oman &amp; more.</p>
-              <a class="hero__btn" href="#register">Book Free Pass</a>
-            </div>
-          </article>
-          <article class="hero__slide" role="group" aria-roledescription="slide" aria-label="2 of 4" aria-hidden="true">
-            <img class="hero__media" src="assets/images/top.webp" width="1200" height="900" alt="" data-parallax>
-            <div class="hero__shade" aria-hidden="true"></div>
-            <div class="hero__content" data-parallax>
-              <span class="hero__badge">Boarding Schools</span>
-              <h2 class="hero__title">Choose the Right Fit for Your Child</h2>
-              <p class="hero__text">Explore legacy boarding schools across 20+ cities — from hill stations to metros.</p>
-              <a class="hero__btn" href="#choose">Explore Schools</a>
+            <img class="hero__media" src="assets/images/join.webp" width="1920" height="680" alt="Join India's largest schools exhibition" data-parallax>
+            <div class="hero__overlay" aria-label="Join the exhibition">
+              <p class="hero__eyebrow">Join the Experience</p>
+              <h1 class="hero__heading">India's Largest School Exhibition</h1>
+              <p class="hero__text">Attend, explore and connect with the best schools across India and beyond.</p>
+              <div class="hero__overlay-actions">
+                <a class="hero__primary-link" href="#register">Register Now</a>
+              </div>
             </div>
           </article>
         </div>
+        <a class="hero__cta" href="#events">Upcoming Events</a>
         <div class="hero__controls">
           <button class="hero__arrow hero__arrow--prev" type="button" aria-label="Previous slide" data-hero-prev>
             <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M13 4l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
@@ -112,73 +114,93 @@
       </div>
     </section>
 
+    <!-- Stats strip -->
     <section class="stats" aria-label="Exhibition highlights">
       <div class="stats__item stats__item--blue">
         <p class="stats__num">1 Million+</p>
-        <p class="stats__text">Parents have found the right school and future pathway for their children</p>
+        <p class="stats__text">Parents have found the right school<br>and future pathway for their children</p>
       </div>
       <div class="stats__item stats__item--red">
         <p class="stats__num">20+ Years</p>
-        <p class="stats__text">of Legacy in organising School shows in 12 countries and 14 Indian cities</p>
+        <p class="stats__text">of Legacy in organising School shows<br>in 12 countries and 14 Indian cities</p>
       </div>
       <div class="stats__item stats__item--blue">
         <p class="stats__num">500+ Top Schools</p>
-        <p class="stats__text">Offering educational opportunities from Nursery to Class 12 worldwide</p>
+        <p class="stats__text">are a part of this show offering educational opportunities<br>to students across the world from Nursery to Class12</p>
       </div>
     </section>
 
+    <!-- 22nd Edition intro -->
+    <section class="intro" aria-labelledby="intro-heading">
+      <div class="intro__wrap">
+        <div class="intro__content">
+          <p class="intro__edition" id="intro-heading">22nd</p>
+          <h2 class="intro__title">Premier Schools<br>Exhibition</h2>
+          <h3 class="intro__subtitle">Represents India&rsquo;s Finest Boarding Schools, International &amp; Day Schools.</h3>
+          <p class="intro__text">&lsquo;Premier Schools Exhibition&rsquo; is a unique exhibition on school admissions and guidance. It brings India&rsquo;s legacy Boarding Schools &amp; New-Age International and Day Schools, across all boards on one platform to help parents choose the right school for their ward.</p>
+          <p class="intro__text">Premier Schools Exhibition&rsquo; is in its 22nd consecutive year, spanning across 10 cities in India and many international locations like Thailand, UAE (Dubai &amp; Abu Dhabi), Oman, Qatar, Nepal, Sri Lanka.</p>
+        </div>
+        <div class="intro__media">
+          <img src="assets/images/top.webp" width="700" height="900" alt="Students at Premier Schools Exhibition">
+        </div>
+      </div>
+    </section>
+
+    <!-- Participating school logos -->
     <section class="marquee-section" id="schools" aria-labelledby="marquee-heading">
-      <div class="section-head">
-        <span class="section-head__label">Our Partners</span>
-        <h2 class="section-head__title" id="marquee-heading">Participating Schools</h2>
-        <p class="section-head__sub">India&rsquo;s leading boarding and international institutions</p>
+      <div class="marquee-section__head">
+        <h2 class="marquee-section__title" id="marquee-heading">Participating Schools</h2>
       </div>
       <div class="marquee-section__rows">
-        <div class="marquee marquee--ltr" tabindex="0" aria-hidden="true">
+        <div class="marquee marquee--ltr" tabindex="0" aria-label="Participating schools row one">
           <div class="marquee__track">
             <ul class="marquee__list">
-              <li class="marquee__item"><img class="marquee__logo" src="assets/images/pse_logos/Group 1.png" width="190" height="190" alt=""></li>
-              <li class="marquee__item"><img class="marquee__logo" src="assets/images/pse_logos/Group 2.png" width="190" height="190" alt=""></li>
-              <li class="marquee__item"><img class="marquee__logo" src="assets/images/LOGOS/19. Kings College.png" width="190" height="190" alt=""></li>
-              <li class="marquee__item"><img class="marquee__logo" src="assets/images/pse_logos/Group 3.png" width="190" height="190" alt=""></li>
-              <li class="marquee__item"><img class="marquee__logo" src="assets/images/pse_logos/Group 4.png" width="190" height="190" alt=""></li>
-              <li class="marquee__item"><img class="marquee__logo" src="assets/images/pse_logos/Group 6.png" width="190" height="190" alt=""></li>
-              <li class="marquee__item"><img class="marquee__logo" src="assets/images/LOGOS/20. GSIS.png" width="190" height="190" alt=""></li>
-              <li class="marquee__item"><img class="marquee__logo" src="assets/images/pse_logos/Group 8.png" width="190" height="190" alt=""></li>
+              <li class="marquee__item"><div class="marquee__cell marquee__cell--br marquee__cell--bb"><img class="marquee__logo" src="assets/images/pse_logos/Group 1.png" width="176" height="176" alt="Participating school logo"></div></li>
+              <li class="marquee__item"><div class="marquee__cell marquee__cell--br marquee__cell--bb"><img class="marquee__logo" src="assets/images/pse_logos/Group 2.png" width="176" height="176" alt="Participating school logo"></div></li>
+              <li class="marquee__item"><div class="marquee__cell marquee__cell--br marquee__cell--bb"><img class="marquee__logo" src="assets/images/LOGOS/19. Kings College.png" width="176" height="176" alt="King's College"></div></li>
+              <li class="marquee__item"><div class="marquee__cell marquee__cell--br marquee__cell--bb"><img class="marquee__logo" src="assets/images/pse_logos/Group 3.png" width="176" height="176" alt="Participating school logo"></div></li>
+              <li class="marquee__item"><div class="marquee__cell marquee__cell--bb"><img class="marquee__logo" src="assets/images/pse_logos/Group 4.png" width="176" height="176" alt="Participating school logo"></div></li>
+              <li class="marquee__item"><div class="marquee__cell marquee__cell--br"><img class="marquee__logo" src="assets/images/pse_logos/Group 6.png" width="176" height="176" alt="Participating school logo"></div></li>
+              <li class="marquee__item"><div class="marquee__cell marquee__cell--br"><img class="marquee__logo" src="assets/images/LOGOS/20. GSIS.png" width="176" height="176" alt="GSIS"></div></li>
+              <li class="marquee__item"><div class="marquee__cell marquee__cell--br"><img class="marquee__logo" src="assets/images/pse_logos/Group 8.png" width="176" height="176" alt="Participating school logo"></div></li>
+              <li class="marquee__item"><div class="marquee__cell"><img class="marquee__logo" src="assets/images/pse_logos/Group 39.png" width="176" height="176" alt="Participating school logo"></div></li>
             </ul>
             <ul class="marquee__list" aria-hidden="true">
-              <li class="marquee__item"><img class="marquee__logo" src="assets/images/pse_logos/Group 1.png" width="190" height="190" alt=""></li>
-              <li class="marquee__item"><img class="marquee__logo" src="assets/images/pse_logos/Group 2.png" width="190" height="190" alt=""></li>
-              <li class="marquee__item"><img class="marquee__logo" src="assets/images/LOGOS/19. Kings College.png" width="190" height="190" alt=""></li>
-              <li class="marquee__item"><img class="marquee__logo" src="assets/images/pse_logos/Group 3.png" width="190" height="190" alt=""></li>
-              <li class="marquee__item"><img class="marquee__logo" src="assets/images/pse_logos/Group 4.png" width="190" height="190" alt=""></li>
-              <li class="marquee__item"><img class="marquee__logo" src="assets/images/pse_logos/Group 6.png" width="190" height="190" alt=""></li>
-              <li class="marquee__item"><img class="marquee__logo" src="assets/images/LOGOS/20. GSIS.png" width="190" height="190" alt=""></li>
-              <li class="marquee__item"><img class="marquee__logo" src="assets/images/pse_logos/Group 8.png" width="190" height="190" alt=""></li>
+              <li class="marquee__item"><div class="marquee__cell marquee__cell--br marquee__cell--bb"><img class="marquee__logo" src="assets/images/pse_logos/Group 1.png" width="176" height="176" alt=""></div></li>
+              <li class="marquee__item"><div class="marquee__cell marquee__cell--br marquee__cell--bb"><img class="marquee__logo" src="assets/images/pse_logos/Group 2.png" width="176" height="176" alt=""></div></li>
+              <li class="marquee__item"><div class="marquee__cell marquee__cell--br marquee__cell--bb"><img class="marquee__logo" src="assets/images/LOGOS/19. Kings College.png" width="176" height="176" alt=""></div></li>
+              <li class="marquee__item"><div class="marquee__cell marquee__cell--br marquee__cell--bb"><img class="marquee__logo" src="assets/images/pse_logos/Group 3.png" width="176" height="176" alt=""></div></li>
+              <li class="marquee__item"><div class="marquee__cell marquee__cell--bb"><img class="marquee__logo" src="assets/images/pse_logos/Group 4.png" width="176" height="176" alt=""></div></li>
+              <li class="marquee__item"><div class="marquee__cell marquee__cell--br"><img class="marquee__logo" src="assets/images/pse_logos/Group 6.png" width="176" height="176" alt=""></div></li>
+              <li class="marquee__item"><div class="marquee__cell marquee__cell--br"><img class="marquee__logo" src="assets/images/LOGOS/20. GSIS.png" width="176" height="176" alt=""></div></li>
+              <li class="marquee__item"><div class="marquee__cell marquee__cell--br"><img class="marquee__logo" src="assets/images/pse_logos/Group 8.png" width="176" height="176" alt=""></div></li>
+              <li class="marquee__item"><div class="marquee__cell"><img class="marquee__logo" src="assets/images/pse_logos/Group 39.png" width="176" height="176" alt=""></div></li>
             </ul>
           </div>
         </div>
-        <div class="marquee marquee--rtl" tabindex="0" aria-hidden="true">
+        <div class="marquee marquee--rtl" tabindex="0" aria-label="Participating schools row two">
           <div class="marquee__track">
             <ul class="marquee__list">
-              <li class="marquee__item"><img class="marquee__logo" src="assets/images/pse_logos/Group 39.png" width="190" height="190" alt=""></li>
-              <li class="marquee__item"><img class="marquee__logo" src="assets/images/pse_logos/Group 3.png" width="190" height="190" alt=""></li>
-              <li class="marquee__item"><img class="marquee__logo" src="assets/images/pse_logos/Group 4.png" width="190" height="190" alt=""></li>
-              <li class="marquee__item"><img class="marquee__logo" src="assets/images/LOGOS/19. Kings College.png" width="190" height="190" alt=""></li>
-              <li class="marquee__item"><img class="marquee__logo" src="assets/images/LOGOS/20. GSIS.png" width="190" height="190" alt=""></li>
-              <li class="marquee__item"><img class="marquee__logo" src="assets/images/pse_logos/Group 6.png" width="190" height="190" alt=""></li>
-              <li class="marquee__item"><img class="marquee__logo" src="assets/images/pse_logos/Group 8.png" width="190" height="190" alt=""></li>
-              <li class="marquee__item"><img class="marquee__logo" src="assets/images/pse_logos/Group 1.png" width="190" height="190" alt=""></li>
+              <li class="marquee__item"><div class="marquee__cell marquee__cell--br marquee__cell--bb"><img class="marquee__logo" src="assets/images/pse_logos/Group 39.png" width="176" height="176" alt="Participating school logo"></div></li>
+              <li class="marquee__item"><div class="marquee__cell marquee__cell--br marquee__cell--bb"><img class="marquee__logo" src="assets/images/pse_logos/Group 8.png" width="176" height="176" alt="Participating school logo"></div></li>
+              <li class="marquee__item"><div class="marquee__cell marquee__cell--br marquee__cell--bb"><img class="marquee__logo" src="assets/images/pse_logos/Group 6.png" width="176" height="176" alt="Participating school logo"></div></li>
+              <li class="marquee__item"><div class="marquee__cell marquee__cell--br marquee__cell--bb"><img class="marquee__logo" src="assets/images/LOGOS/20. GSIS.png" width="176" height="176" alt="GSIS"></div></li>
+              <li class="marquee__item"><div class="marquee__cell marquee__cell--bb"><img class="marquee__logo" src="assets/images/LOGOS/19. Kings College.png" width="176" height="176" alt="King's College"></div></li>
+              <li class="marquee__item"><div class="marquee__cell marquee__cell--br"><img class="marquee__logo" src="assets/images/pse_logos/Group 4.png" width="176" height="176" alt="Participating school logo"></div></li>
+              <li class="marquee__item"><div class="marquee__cell marquee__cell--br"><img class="marquee__logo" src="assets/images/pse_logos/Group 3.png" width="176" height="176" alt="Participating school logo"></div></li>
+              <li class="marquee__item"><div class="marquee__cell marquee__cell--br"><img class="marquee__logo" src="assets/images/pse_logos/Group 2.png" width="176" height="176" alt="Participating school logo"></div></li>
+              <li class="marquee__item"><div class="marquee__cell"><img class="marquee__logo" src="assets/images/pse_logos/Group 1.png" width="176" height="176" alt="Participating school logo"></div></li>
             </ul>
             <ul class="marquee__list" aria-hidden="true">
-              <li class="marquee__item"><img class="marquee__logo" src="assets/images/pse_logos/Group 39.png" width="190" height="190" alt=""></li>
-              <li class="marquee__item"><img class="marquee__logo" src="assets/images/pse_logos/Group 3.png" width="190" height="190" alt=""></li>
-              <li class="marquee__item"><img class="marquee__logo" src="assets/images/pse_logos/Group 4.png" width="190" height="190" alt=""></li>
-              <li class="marquee__item"><img class="marquee__logo" src="assets/images/LOGOS/19. Kings College.png" width="190" height="190" alt=""></li>
-              <li class="marquee__item"><img class="marquee__logo" src="assets/images/LOGOS/20. GSIS.png" width="190" height="190" alt=""></li>
-              <li class="marquee__item"><img class="marquee__logo" src="assets/images/pse_logos/Group 6.png" width="190" height="190" alt=""></li>
-              <li class="marquee__item"><img class="marquee__logo" src="assets/images/pse_logos/Group 8.png" width="190" height="190" alt=""></li>
-              <li class="marquee__item"><img class="marquee__logo" src="assets/images/pse_logos/Group 1.png" width="190" height="190" alt=""></li>
+              <li class="marquee__item"><div class="marquee__cell marquee__cell--br marquee__cell--bb"><img class="marquee__logo" src="assets/images/pse_logos/Group 39.png" width="176" height="176" alt=""></div></li>
+              <li class="marquee__item"><div class="marquee__cell marquee__cell--br marquee__cell--bb"><img class="marquee__logo" src="assets/images/pse_logos/Group 8.png" width="176" height="176" alt=""></div></li>
+              <li class="marquee__item"><div class="marquee__cell marquee__cell--br marquee__cell--bb"><img class="marquee__logo" src="assets/images/pse_logos/Group 6.png" width="176" height="176" alt=""></div></li>
+              <li class="marquee__item"><div class="marquee__cell marquee__cell--br marquee__cell--bb"><img class="marquee__logo" src="assets/images/LOGOS/20. GSIS.png" width="176" height="176" alt=""></div></li>
+              <li class="marquee__item"><div class="marquee__cell marquee__cell--bb"><img class="marquee__logo" src="assets/images/LOGOS/19. Kings College.png" width="176" height="176" alt=""></div></li>
+              <li class="marquee__item"><div class="marquee__cell marquee__cell--br"><img class="marquee__logo" src="assets/images/pse_logos/Group 4.png" width="176" height="176" alt=""></div></li>
+              <li class="marquee__item"><div class="marquee__cell marquee__cell--br"><img class="marquee__logo" src="assets/images/pse_logos/Group 3.png" width="176" height="176" alt=""></div></li>
+              <li class="marquee__item"><div class="marquee__cell marquee__cell--br"><img class="marquee__logo" src="assets/images/pse_logos/Group 2.png" width="176" height="176" alt=""></div></li>
+              <li class="marquee__item"><div class="marquee__cell"><img class="marquee__logo" src="assets/images/pse_logos/Group 1.png" width="176" height="176" alt=""></div></li>
             </ul>
           </div>
         </div>
@@ -186,27 +208,85 @@
       <p class="sr-only">Participating schools include leading boarding and international schools from across India.</p>
     </section>
 
-    <section class="choose" id="choose" aria-labelledby="choose-heading">
-      <div class="choose__bg" aria-hidden="true"></div>
-      <div class="choose__wrap">
-        <div class="section-head section-head--light">
-          <span class="section-head__label">For Parents</span>
-          <h2 class="section-head__title" id="choose-heading">Choose the Right School</h2>
-          <p class="section-head__sub">Everything you need to decide — in one visit</p>
+    <!-- Glimpse of the Show -->
+    <section class="exhibition" id="gallery" aria-labelledby="exhibition-heading">
+      <div class="exhibition__wrap">
+        <h2 class="exhibition__title" id="exhibition-heading">Glimpse of the Show</h2>
+        <div class="exhibition__slider" role="region" aria-roledescription="carousel" aria-label="Exhibition gallery">
+          <button class="exhibition__arrow exhibition__arrow--prev" type="button" aria-label="Previous photos" data-exhibition-prev>
+            <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M13 4l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </button>
+          <div class="exhibition__viewport" data-exhibition-viewport tabindex="0">
+            <div class="exhibition__track" data-exhibition-track>
+              <figure class="exhibition__card">
+                <img class="exhibition__card-img" src="assets/images/gallery/mayo.webp" width="500" height="333" alt="Mayo College and Mayo Girl's School">
+              </figure>
+              <figure class="exhibition__card">
+                <img class="exhibition__card-img" src="assets/images/gallery/GREENWOOD HIGH INTERNATIONAL SCHOOL.webp" width="500" height="333" alt="Greenwood High International School">
+              </figure>
+              <figure class="exhibition__card">
+                <img class="exhibition__card-img" src="assets/images/gallery/HARROW INTERNATIONAL SCHOOL.webp" width="500" height="333" alt="Harrow International School">
+              </figure>
+              <figure class="exhibition__card">
+                <img class="exhibition__card-img" src="assets/images/gallery/INDUS INTERNATIONAL SCHOOL.webp" width="500" height="333" alt="Indus International School">
+              </figure>
+              <figure class="exhibition__card">
+                <img class="exhibition__card-img" src="assets/images/gallery/KODAIKANAL INTERNATIONAL SCHOOL.webp" width="500" height="333" alt="Kodaikanal International School">
+              </figure>
+              <figure class="exhibition__card">
+                <img class="exhibition__card-img" src="assets/images/gallery/GOOD SHEPHERD INTERNATIONAL SCHOOL.webp" width="500" height="333" alt="Good Shepherd International School">
+              </figure>
+              <figure class="exhibition__card">
+                <img class="exhibition__card-img" src="assets/images/gallery/mussoorie.webp" width="500" height="333" alt="Mussoorie International School">
+              </figure>
+              <figure class="exhibition__card">
+                <img class="exhibition__card-img" src="assets/images/gallery/aga-khan.webp" width="500" height="333" alt="The Aga Khan Academy">
+              </figure>
+            </div>
+          </div>
+          <button class="exhibition__arrow exhibition__arrow--next" type="button" aria-label="Next photos" data-exhibition-next>
+            <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M7 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </button>
         </div>
+        <div class="exhibition__foot">
+          <button class="exhibition__pause" type="button" aria-pressed="false" aria-label="Pause auto-play" data-exhibition-pause>
+            <svg class="exhibition__pause-icon exhibition__pause-icon--pause" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 2h3v12H3V2zm7 0h3v12h-3V2z" fill="currentColor"/></svg>
+            <svg class="exhibition__pause-icon exhibition__pause-icon--play" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2l10 6-10 6V2z" fill="currentColor"/></svg>
+          </button>
+          <a class="exhibition__link" href="#gallery">View Gallery</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Choose the School -->
+    <section class="choose" id="choose" aria-labelledby="choose-heading">
+      <div class="choose__wrap">
+        <h2 class="choose__title" id="choose-heading">Premier Schools Exhibition empowers parents<br>to choose the Right School for their children</h2>
         <div class="choose__carousel" role="region" aria-roledescription="carousel" aria-label="School benefits">
           <div class="choose__track" data-choose-track>
             <article class="choose__card" role="group" aria-roledescription="slide" aria-label="1 of 4: Collect brochures and apply on the spot">
-              <img class="choose__card-img" src="assets/images/b1.webp" width="400" height="300" alt="Collect brochures, apply on the spot, and know about merit scholarships">
+              <img class="choose__card-img" src="assets/images/b1.webp" width="400" height="260" alt="">
+              <div class="choose__card-body">
+                <p class="choose__card-text">Collect brochures, apply on the spot, and know about merit scholarships</p>
+              </div>
             </article>
             <article class="choose__card" role="group" aria-roledescription="slide" aria-label="2 of 4: Compare schools on the spot" aria-hidden="true">
-              <img class="choose__card-img" src="assets/images/b2.webp" width="400" height="300" alt="Compare schools on the spot, considering Fees, Location, Board, Culture, Alumni etc.">
+              <img class="choose__card-img" src="assets/images/b2.webp" width="400" height="260" alt="">
+              <div class="choose__card-body">
+                <p class="choose__card-text">Compare schools on the spot, considering Fees, Location, Board, Culture, Alumni etc.</p>
+              </div>
             </article>
             <article class="choose__card" role="group" aria-roledescription="slide" aria-label="3 of 4: Choose in a few hours" aria-hidden="true">
-              <img class="choose__card-img" src="assets/images/b3.webp" width="400" height="300" alt="Choose the right school for your ward in less than a few hours, hassle free">
+              <img class="choose__card-img" src="assets/images/b3.webp" width="400" height="260" alt="">
+              <div class="choose__card-body">
+                <p class="choose__card-text">Choose the right school for your ward in less than a few hours, hassle free!</p>
+              </div>
             </article>
             <article class="choose__card" role="group" aria-roledescription="slide" aria-label="4 of 4: Meet principals directly" aria-hidden="true">
-              <img class="choose__card-img" src="assets/images/b4.webp" width="400" height="300" alt="Unique opportunity to directly interact with School Principals and Admission Heads">
+              <img class="choose__card-img" src="assets/images/b4.webp" width="400" height="260" alt="">
+              <div class="choose__card-body">
+                <p class="choose__card-text">Unique opportunity to directly interact with School Principals &amp; Admission Heads</p>
+              </div>
             </article>
           </div>
           <div class="choose__nav">
@@ -222,128 +302,50 @@
       </div>
     </section>
 
-    <section class="exhibition" id="exhibition" aria-labelledby="exhibition-heading">
-      <div class="exhibition__wrap">
-        <div class="exhibition__head">
-          <div class="section-head section-head--left">
-            <span class="section-head__label">Gallery</span>
-            <h2 class="section-head__title" id="exhibition-heading">Glimpse of the Show</h2>
-            <p class="section-head__sub">Moments from past exhibitions across India</p>
-          </div>
-          <button class="exhibition__pause" type="button" aria-pressed="false" aria-label="Pause auto-play" data-exhibition-pause>
-            <svg class="exhibition__pause-icon exhibition__pause-icon--play" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2l10 6-10 6V2z" fill="currentColor"/></svg>
-            <svg class="exhibition__pause-icon exhibition__pause-icon--pause" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 2h3v12H3V2zm7 0h3v12h-3V2z" fill="currentColor"/></svg>
-          </button>
-        </div>
-        <div class="exhibition__slider" role="region" aria-roledescription="carousel" aria-label="Exhibition gallery">
-          <button class="exhibition__arrow exhibition__arrow--prev" type="button" aria-label="Previous photos" data-exhibition-prev>
-            <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M13 4l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-          </button>
-          <div class="exhibition__viewport" data-exhibition-viewport>
-            <div class="exhibition__track" data-exhibition-track>
-              <figure class="exhibition__card">
-                <img class="exhibition__card-img" src="assets/images/gallery/mayo.webp" width="500" height="333" alt="Mayo College and Mayo Girl's School">
-                <figcaption class="exhibition__card-cap">Mayo College</figcaption>
-              </figure>
-              <figure class="exhibition__card">
-                <img class="exhibition__card-img" src="assets/images/gallery/GREENWOOD HIGH INTERNATIONAL SCHOOL.webp" width="500" height="333" alt="Greenwood High International School">
-                <figcaption class="exhibition__card-cap">Greenwood High</figcaption>
-              </figure>
-              <figure class="exhibition__card">
-                <img class="exhibition__card-img" src="assets/images/gallery/HARROW INTERNATIONAL SCHOOL.webp" width="500" height="333" alt="Harrow International School">
-                <figcaption class="exhibition__card-cap">Harrow International</figcaption>
-              </figure>
-              <figure class="exhibition__card">
-                <img class="exhibition__card-img" src="assets/images/gallery/INDUS INTERNATIONAL SCHOOL.webp" width="500" height="333" alt="Indus International School">
-                <figcaption class="exhibition__card-cap">Indus International</figcaption>
-              </figure>
-              <figure class="exhibition__card">
-                <img class="exhibition__card-img" src="assets/images/gallery/KODAIKANAL INTERNATIONAL SCHOOL.webp" width="500" height="333" alt="Kodaikanal International School">
-                <figcaption class="exhibition__card-cap">Kodaikanal International</figcaption>
-              </figure>
-              <figure class="exhibition__card">
-                <img class="exhibition__card-img" src="assets/images/gallery/GOOD SHEPHERD INTERNATIONAL SCHOOL.webp" width="500" height="333" alt="Good Shepherd International School">
-                <figcaption class="exhibition__card-cap">Good Shepherd</figcaption>
-              </figure>
-              <figure class="exhibition__card">
-                <img class="exhibition__card-img" src="assets/images/gallery/mussoorie.webp" width="500" height="333" alt="Mussoorie International School">
-                <figcaption class="exhibition__card-cap">Mussoorie International</figcaption>
-              </figure>
-              <figure class="exhibition__card">
-                <img class="exhibition__card-img" src="assets/images/gallery/aga-khan.webp" width="500" height="333" alt="The Aga Khan Academy">
-                <figcaption class="exhibition__card-cap">Aga Khan Academy</figcaption>
-              </figure>
-            </div>
-          </div>
-          <button class="exhibition__arrow exhibition__arrow--next" type="button" aria-label="Next photos" data-exhibition-next>
-            <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M7 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-          </button>
+    <!-- Join CTA -->
+    <section class="cta-join" id="register" aria-labelledby="cta-heading">
+      <img class="cta-join__bg" src="assets/images/join.webp" width="1920" height="544" alt="">
+      <div class="cta-join__content">
+        <h2 class="cta-join__title" id="cta-heading">Come Attend India&rsquo;s Largest and Most Reputed Exhibition on Schools!</h2>
+        <div class="cta-join__actions">
+          <a class="cta-join__btn" href="#register">Register Now</a>
+          <a class="cta-join__btn cta-join__btn--outline" href="#">FAQ&rsquo;s</a>
         </div>
       </div>
     </section>
 
-    <section class="register" id="register" aria-labelledby="register-heading">
-      <div class="register__bg" aria-hidden="true"></div>
-      <div class="register__inner">
-        <span class="register__label">Free Entry</span>
-        <h2 class="register__title" id="register-heading">Reserve Your Family Pass</h2>
-        <p class="register__text">Register now and skip the queue on arrival day.</p>
-        <form class="register__form" action="#" method="post">
-          <label class="register__field">
-            <span class="register__field-label">Full name</span>
-            <input class="register__input" type="text" name="name" required autocomplete="name" placeholder="Your name">
-          </label>
-          <label class="register__field">
-            <span class="register__field-label">Email address</span>
-            <input class="register__input" type="email" name="email" required autocomplete="email" placeholder="you@email.com">
-          </label>
-          <button class="register__submit" type="submit">Get My Pass</button>
-        </form>
-      </div>
-    </section>
+    <section class="events-anchor" id="events" aria-hidden="true"></section>
   </main>
 
   <footer class="footer">
-    <div class="footer__inner">
-      <div class="footer__top">
-        <div class="footer__brand">
-          <a class="footer__logo" href="#" aria-label="Premier Schools Exhibition home">
-            <img src="assets/images/headerlogo.webp" width="180" height="48" alt="">
-          </a>
-          <p class="footer__tagline">Asia&rsquo;s largest boarding schools exhibition, organised by AFAIRS Exhibitions &amp; Media Pvt. Ltd.</p>
+    <div class="footer__wrap">
+      <div class="footer__brand">
+        <a class="footer__logo" href="#" aria-label="Premier Schools Exhibition home">
+          <img src="assets/images/headerlogo.webp" width="180" height="48" alt="">
+        </a>
+      </div>
+      <div class="footer__grid">
+        <div class="footer__col">
+          <h3 class="footer__heading">Corporate Office:</h3>
+          <address class="footer__address">
+            Suite B-5, Ballygunge Park Tower,<br>
+            67B Ballygunge Circular Road,<br>
+            Kolkata &ndash; 700019<br>
+            <span class="footer__label">Ph:</span>
+            <a class="footer__tel" href="tel:+919674805912">9674805912</a> /
+            <a class="footer__tel" href="tel:+919674585012">9674585012</a>
+          </address>
         </div>
-        <div class="footer__grid">
-          <div class="footer__col">
-            <h3 class="footer__heading">Corporate Office</h3>
-            <address class="footer__address">
-              Suite B-5, Ballygunge Park Tower,<br>
-              67B Ballygunge Circular Road,<br>
-              Kolkata &ndash; 700019
-            </address>
-            <a class="footer__tel" href="tel:+919674805912">+91 96748 05912</a>
-          </div>
-          <div class="footer__col">
-            <h3 class="footer__heading">Ahmedabad Office</h3>
-            <address class="footer__address">
-              12/AA, Swastik Chambers,<br>
-              Near CU Shah College, Ashram Road,<br>
-              Ahmedabad &ndash; 380009
-            </address>
-          </div>
-          <div class="footer__col">
-            <h3 class="footer__heading">Explore</h3>
-            <nav class="footer__nav" aria-label="Footer">
-              <a class="footer__link" href="#schools">Schools</a>
-              <a class="footer__link" href="#choose">Choose</a>
-              <a class="footer__link" href="#exhibition">Gallery</a>
-              <a class="footer__link" href="#register">Register</a>
-            </nav>
-          </div>
+        <div class="footer__col">
+          <h3 class="footer__heading">Ahmedabad Office:</h3>
+          <address class="footer__address">
+            12/AA, Swastik Chambers,<br>
+            Near CU Shah College, Ashram Road,<br>
+            Ahmedabad &ndash; 380009
+          </address>
         </div>
       </div>
-      <div class="footer__bottom">
-        <p class="footer__copy">&copy; 2026 Premier Schools Exhibition. All rights reserved.</p>
-      </div>
+      <p class="footer__copy">&copy; 2026 Premier Schools Exhibition. All rights reserved.</p>
     </div>
   </footer>
 
